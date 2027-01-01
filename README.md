@@ -1,7 +1,3 @@
-```text
-  NORMAL │ mek-sans.md │ utf-8 │ markdown                          1:1  Top
-```
-
 # Hi, I'm Eng Vireak Sathya (`mek-sans`)
 
 Year 4 Software Engineering student at CADT focused on **Full Stack**, **Backend**, and **AI/ML** development.
@@ -22,9 +18,3 @@ Year 4 Software Engineering student at CADT focused on **Full Stack**, **Backend
 ## Contact
 - **Email:** eng.vireaksathya@gmail.com
 - **GitHub:** https://github.com/mek-sans
-
-```text
-~
-~
-  NORMAL │ mek-sans.md │ unix │ utf-8 │ 100%                           Bot
-```
